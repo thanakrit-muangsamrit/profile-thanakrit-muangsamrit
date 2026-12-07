@@ -645,8 +645,6 @@ footer {
     letter-spacing: 1.5px;
 }
 
-/* RESPONSIVE */
-
 @media (max-width: 760px) {
 
     body {
@@ -787,8 +785,6 @@ footer {
         font-size: 7px;
     }
 }
-
-/* ACCESSIBILITY */
 
 a:focus-visible {
     outline: 2px solid var(--cyan);
